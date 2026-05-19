@@ -1,0 +1,6 @@
+{
+    "ignore": [
+        "flexion_ai_assistant_server/env",
+        "flexion_person_follow/env"
+    ]
+}

@@ -1,0 +1,11 @@
+install/
+build/
+log/
+**/.DS_Store
+
+lib/CMakeFiles/
+lib/cmake_install.cmake
+lib/CMakeCache.txt 
+
+# git rm --cached lib/CMakeCache.txt lib/cmake_install.cmake
+# git rm -r --cached lib/CMakeFiles/

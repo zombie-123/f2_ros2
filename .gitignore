@@ -1,0 +1,10 @@
+.vscode/
+.trae/
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.whl
+*.db
+.DS_Store

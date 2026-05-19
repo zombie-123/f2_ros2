@@ -1,0 +1,5 @@
+{
+    "ignore": [
+        "flexion_ai_assistant_server/env"
+    ]
+}

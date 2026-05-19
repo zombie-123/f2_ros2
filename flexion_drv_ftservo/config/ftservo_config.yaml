@@ -1,0 +1,8 @@
+serial_port: "/dev/f1_servo"
+can_id: 0x01
+position_min: 0
+position_max: 4095
+default_speed: 200
+default_acceleration: 200
+default_torque: 500
+default_move_time: 500

@@ -1,0 +1,10 @@
+# 1.基于产品描述
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", ATTRS{product}=="USB Serial", SYMLINK+="f1_servo", MODE="0666"
+
+# # 2.基于USB设备路径（最稳定，推荐）
+# SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", ATTRS{devpath}=="2.4.4.2", SYMLINK+="f1_servo", MODE="0666"
+
+
+
+# sudo udevadm control --reload-rules
+# sudo udevadm trigger

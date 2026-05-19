@@ -1,0 +1,21 @@
+
+[Unit]
+Description=arm controller
+#After=graphical.target
+After=network.target
+
+[Service]
+ExecStartPre=/bin/sleep 15
+ExecStart=/home/wheeltec/f2_ros2/flexion_arm_ros2/run.sh
+Restart=on-failure
+User=wheeltec
+Type=simple
+
+TimeoutStartSec=90
+
+Nice=-5
+
+[Install]
+#WantedBy=graphical.target
+WantedBy=multi-user.target
+

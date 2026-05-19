@@ -1,0 +1,9 @@
+topics:
+  cmd_vel: "/cmd_vel"
+  body_cmd: "/f2/body/strcmd"
+  agv_position: "/f2/agv/goto"
+  awake_angle: "/awake_angle"
+  motion_control: "/motion_msg"
+  arm_action: "/f2/arm/action"
+  ftservo_pos: "/f1/ftservo/pos"
+  ftservo_action: "/f1/ftservo/action"

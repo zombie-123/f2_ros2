@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot name="f2_chassis">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.022321 0.0068268 0.065536" rpy="0 0 0" />
+      <mass value="16.18" />
+      <inertia ixx="0.091014" ixy="3.432E-05" ixz="-0.00019747" iyy="0.063458" iyz="1.255E-05" izz="0.14773" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/base_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.61569 0.64314 0.67451 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="wheel_left_link">
+    <inertial>
+      <origin xyz="-2.9889E-09 0.00018355 -2.8528E-08" rpy="0 0 0" />
+      <mass value="0.59551" />
+      <inertia ixx="0.00064972" ixy="-1.6078E-10" ixz="-1.8985E-10" iyy="0.0010482" iyz="2.236E-10" izz="0.00064969" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/wheel_left_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/wheel_left_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="wheel_left_joint" type="continuous">
+    <origin xyz="0.13099 0.11487 0.035" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="wheel_left_link" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0" effort="0" velocity="0" />
+  </joint>
+  <link name="wheel_right_link">
+    <inertial>
+      <origin xyz="-2.9889E-09 -0.00018355 2.8528E-08" rpy="0 0 0" />
+      <mass value="0.59551" />
+      <inertia ixx="0.00064972" ixy="1.6078E-10" ixz="1.8985E-10" iyy="0.0010482" iyz="2.236E-10" izz="0.00064969" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/wheel_right_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/wheel_right_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="wheel_right_joint" type="continuous">
+    <origin xyz="0.13099 -0.11493 0.035" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="wheel_right_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="0" effort="0" velocity="0" />
+  </joint>
+  <link name="laser_link">
+    <inertial>
+      <origin xyz="0.00018335 -5.2306E-07 -0.01395" rpy="0 0 0" />
+      <mass value="0.060076" />
+      <inertia ixx="1.4589E-05" ixy="5.8861E-10" ixz="-4.9092E-10" iyy="1.4527E-05" iyz="3.8965E-10" izz="1.8112E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/laser_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.22353 0.22353 0.22353 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/laser_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="laser_joint" type="fixed">
+    <origin xyz="0.13999 -2.7993E-05 0.17985" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="laser_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="recharge_link">
+    <inertial>
+      <origin xyz="0.19572 0.0011316 -0.030002" rpy="0 0 0" />
+      <mass value="24.465" />
+      <inertia ixx="0.28542" ixy="-0.00026585" ixz="-0.058901" iyy="0.3956" iyz="-0.0011651" izz="0.50024" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/recharge_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.61569 0.64314 0.67451 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/recharge_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="recharge_joint" type="fixed">
+    <origin xyz="-0.24779 -2.7993E-05 0.0945" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="recharge_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="camera_link">
+    <inertial>
+      <origin xyz="-0.0016106 -2.3198E-06 -7.4279E-07" rpy="0 0 0" />
+      <mass value="0.11069" />
+      <inertia ixx="0.00024832" ixy="-2.1757E-11" ixz="-1.065E-07" iyy="9.5279E-06" iyz="-2.629E-09" izz="0.000239" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/camera_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.61569 0.64314 0.67451 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://f2_description/meshes/chassis/camera_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="camera_joint" type="fixed">
+    <origin xyz="0.23975 -2.6534E-05 0.072454" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="camera_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+</robot>

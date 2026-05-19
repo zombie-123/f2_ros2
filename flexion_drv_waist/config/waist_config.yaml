@@ -1,0 +1,13 @@
+# Eyou接口配置文件
+can_port: "can2"          # CAN端口名称: can0, can1, can2, can3, can4, can5, can6, can7
+# motor_mode: CSP           # CSP或者PP
+motor_mode: PP           # CSP或者PP
+velocity: 10.0            # 速度 (度/秒)  原来默认值为1000000，合45度每秒
+acceleration: 10.0        # 加速度 (度/秒²)
+deceleration: 10.0        # 减速度 (度/秒²)
+is_relative: false        # 是否为相对位置模式
+is_immediately: true      # 是否立即执行
+is_update: false          # 是否使用更新位置模式
+control_frequency: 1  # CSP模式下的更新频率
+enable_csp_adjustment: false
+motor_ids: [1, 2, 3]

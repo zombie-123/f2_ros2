@@ -1,0 +1,35 @@
+battery_manager:
+  ros__parameters:
+    # 发布间隔（秒），默认180秒（3分钟）
+    publish_interval: 180.0
+    
+    # 请求间隔（秒），协议要求400ms
+    request_interval: 0.4
+    
+    # CAN接口配置
+    can_interface: "can3"
+    can_baudrate: 500000
+    
+    # 是否启用CAN过滤器
+    enable_can_filters: false
+    
+    # 是否启用自动上报
+    enable_automatic_report: true
+    
+    # 电池串数（0表示自动识别）
+    battery_cell_count: 0
+    
+    # 电池类型配置
+    battery_type: "LFP_3_2V"  # LFP_3_2V, NMC_3_7V, OTHER
+    
+    # CAN监控间隔（秒）
+    can_monitor_interval: 5.0
+    
+    # 告警阈值
+    voltage_alarm_threshold: 4.2     # 单体过压告警阈值(V)
+    voltage_warning_threshold: 3.0   # 单体欠压告警阈值(V)
+    temperature_alarm_threshold: 60.0 # 高温告警阈值(°C)
+    temperature_warning_threshold: -10.0 # 低温告警阈值(°C)
+    
+    # 日志级别
+    log_level: "DEBUG"

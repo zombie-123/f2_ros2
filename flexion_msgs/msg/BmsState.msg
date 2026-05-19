@@ -1,0 +1,15 @@
+uint8 version
+uint8 status
+uint8 soc
+uint8 mos
+uint16 current
+uint16 protect
+uint16 tempe_high
+uint16 temp_low
+uint16 remain_vol
+uint16 total_vol
+uint16 recycle_vol
+uint16 cycle
+uint32 alarm_level1
+uint32 alarm_level2
+uint16[6] cell_vol

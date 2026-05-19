@@ -1,0 +1,11 @@
+uint8 mode
+float32 p
+float32 v
+float32 ddq
+float32 tau_est
+float32 p_raw
+float32 v_raw
+float32 ddq_raw
+int8 temperature
+uint32 lost
+uint32[2] reserve

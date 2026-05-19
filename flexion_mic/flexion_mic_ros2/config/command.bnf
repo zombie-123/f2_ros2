@@ -1,0 +1,11 @@
+﻿#BNF+IAT 1.0 UTF-8;
+!grammar call;
+!slot <subject>;
+!slot <verb>;
+!slot <object>;
+
+!start <cmdstart>;
+<cmdstart>:[<subject>][<verb>]<object>;
+<subject>:身体|摄像头;
+<verb>:开始|停止|回到|去|过来|休眠|唤醒|失败|遇到|倒|查|取消|调低|调高|设置|回去|点点|点|前|后|左|右|停|剩余|系统|展示;
+<object>:巡检|出品点|充电|办公室|会议室|跟随|5次|10次|障碍物|电量|开门|上升|下降|前倾|后仰|静音|音量|头|A点|B点|C点|D点|E点|F点|进|退|转|移|下|电量|状态|手势;

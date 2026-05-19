@@ -1,0 +1,13 @@
+rohand_node:
+  ros__parameters:
+    # 每只手独立配置，can_interface 可以相同也可以不同
+    # 四个数组长度必须一致
+    hands:
+      names:          ["left",       "right"]
+      master_id: 0x10
+      ids:            [0x15,           0x16]      # 十进制: 0x15=21, 0x16=22
+      can_interfaces: ["can0",       "can1"]      # 左手 can0，右手 can1
+      topic_prefixes: ["/f2/hand/left", "/f2/hand/right"]
+
+    # 若两只手在同一 CAN 口，填相同接口名即可：
+    # can_interfaces: ["can1", "can1"]

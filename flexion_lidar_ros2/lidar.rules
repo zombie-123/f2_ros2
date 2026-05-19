@@ -1,0 +1,12 @@
+
+# lidar
+KERNEL=="ttyACM*", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="55d4", ATTRS{serial}=="5A6D010028", GROUP:="dialout", SYMLINK+="f2_lidar"
+
+
+# udevadm info -a -p $(udevadm info -q path -n /dev/ttyACM1)
+
+# 将当前用户添加到dialout组
+# sudo usermod -aG dialout $USER
+
+# sudo udevadm control --reload-rules
+# sudo udevadm trigger
